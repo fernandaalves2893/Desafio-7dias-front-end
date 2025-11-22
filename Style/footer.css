@@ -1,0 +1,50 @@
+.contato{
+    margin-top: 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(252, 252, 252);
+}
+
+.contate{
+    font-size: 20px;
+    color: var(--graycolor);
+    
+}
+
+.text::placeholder{
+    font-family: var(--fonte);
+    font-size: 16px;
+    color: var(--graycolor);
+
+}
+
+.text{
+    padding: 1em;
+    padding-right: 15em;;
+    border-color: gainsboro; 
+    border-radius: 7%;
+    width: 90%;
+}
+
+.button-cadastrar{
+    background-color: var(--redcolor);
+    color: var(--whitecolor);
+    border-radius: 7%;
+    border-color: transparent;
+    font-weight: 16px;
+    padding: 1em
+}
+
+.caixacadastro{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.contate1{
+    font-size: 16px;
+    font-family: var(--fonte);
+    color: var(--graycolor);
+    font-weight: 400;
+}

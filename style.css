@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url(Style/header.css);
+@import url(Style/section1.css);
+@import url(Style/Numbers.css);
+@import url(Style/vagas.css);
+@import url(Style/opnioes.css);
+@import url(Style/footer.css);
+
+
+:root{
+    --fonte: "Inter";
+    --redcolor: #8E2424;
+    --graycolor: #667085;
+    --blackcolor: #101828;
+    --whitecolor: #FFFFFF;
+    --fontcolor: #3A404E; 
+}

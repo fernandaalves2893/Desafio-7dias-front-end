@@ -1,0 +1,45 @@
+.cabeçalho{
+    background-color: var(--whitecolor);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-family: var(--fonte);
+     color: var(--fontcolor);
+     font-weight:400;
+}
+
+.hiperlink{
+    text-decoration: none;
+    color: var(--fontcolor);
+    font-size: 16px;
+}
+
+.left{
+    display: flex;    
+    font-size: 18px;
+    gap: 10px;
+  
+}
+
+.mid{
+    display: flex;    
+    gap: 32px;
+    
+}
+
+.right{
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.button_entrar{
+    background-color: var(--redcolor);
+    font-size: 16px;
+    color: var( --whitecolor);
+    border-radius: 5px;
+    padding: 1em;
+    border-color: var(--whitecolor);
+   
+
+}

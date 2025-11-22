@@ -1,0 +1,37 @@
+.ournumbers{
+    font-family: var(--fonte);
+    display: flex;
+    justify-content: space-around;
+    align-items: baseline;
+    gap: 20px;
+    
+    
+}
+
+.number{
+    font-size: 60px;
+    font-weight: 700;
+    color: var(--redcolor);
+}
+
+.category{
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--blackcolor);
+}
+
+.details{
+    font-size: 16px;
+    color: var(--graycolor);
+    font-weight: 400;
+    text-align: justify;
+}
+
+.numbers{
+    border: 2px solid;
+    width: 25%;
+    height: 25%;
+    margin-left: 3%;
+    margin-right: 3%;
+    border-color: transparent;
+}
